@@ -17,11 +17,10 @@ int main() {
     }
 
     cout << endl;
-    cout << "1. n = years * freq = " << n << endl;
+    cout << "1. n = " << n << endl;
     cout << "2. The loop executes " << count << " times." << endl;
     cout << "3. It does not process the final period, i = 6." << endl;
-    cout << "4. In bond cash-flow calculation, this can omit the last coupon and" << endl;
-    cout << "   principal repayment, making the bond price too low." << endl;
+    cout << "4. In bond cash-flow calculation, this can omit the last coupon and principal repayment, making the bond price too low." << endl;
 
     return 0;
 }

@@ -24,11 +24,5 @@ int main() {
         cout << "fabs(x - 0.3) < epsilon: not close enough" << endl;
     }
 
-    cout << endl;
-    cout << "1. The program does not always safely output Equal." << endl;
-    cout << "2. Decimal values such as 0.1 and 0.2 cannot be represented exactly" << endl;
-    cout << "   in binary floating-point format." << endl;
-    cout << "3. Use a tolerance, for example fabs(x - 0.3) < epsilon." << endl;
-
     return 0;
 }
