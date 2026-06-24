@@ -18,7 +18,6 @@ int main() {
     }
 
     cout << fixed << setprecision(10);
-    cout << "A4. Accumulator initialization" << endl;
     cout << "Initialized coupon PV sum = " << price << endl;
 
     return 0;

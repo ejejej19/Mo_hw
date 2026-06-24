@@ -9,7 +9,6 @@ int main() {
     double epsilon = 1e-10;
 
     cout << fixed << setprecision(17);
-    cout << "A2. Floating-point comparison" << endl;
     cout << "x = " << x << endl;
 
     if (x == 0.3) {

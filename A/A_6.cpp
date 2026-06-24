@@ -12,7 +12,6 @@ int main() {
     double correctPv = cashflow / (1.0 + y / freq);
 
     cout << fixed << setprecision(10);
-    cout << "A6. Operator precedence and formula conversion" << endl;
     cout << "Wrong expression result   = " << wrongPv << endl;
     cout << "Correct expression result = " << correctPv << endl;
 

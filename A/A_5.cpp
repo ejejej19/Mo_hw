@@ -8,15 +8,10 @@ int main() {
     int n = years * freq;
     int count = 0;
 
-    cout << "A5. Off-by-one error" << endl;
-    cout << "Loop output with i < n:" << endl;
-
     for (int i = 1; i < n; ++i) {
-        cout << i << endl;
         ++count;
     }
 
-    cout << endl;
     cout << "1. n = " << n << endl;
     cout << "2. The loop executes " << count << " times." << endl;
     cout << "3. It does not process the final period, i = 6." << endl;

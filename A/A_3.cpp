@@ -13,7 +13,6 @@ int main() {
     double pv = cashflow / pow(1.0 + y / m, i);
 
     cout << fixed << setprecision(10);
-    cout << "A3. pow() and discounting formula" << endl;
     cout << "PV = " << pv << endl;
 
     return 0;
